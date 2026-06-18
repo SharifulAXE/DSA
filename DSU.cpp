@@ -31,6 +31,7 @@ void make_set(int n)
     }
 }
 
+
 int find_parent(int v)
 {
     if(parent[v] == v)
@@ -38,6 +39,7 @@ int find_parent(int v)
 
     return parent[v] = find_parent(parent[v]);
 }
+
 
 void Union(int a, int b)
 {
